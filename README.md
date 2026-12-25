@@ -16,7 +16,7 @@ End-to-end sales, fulfillment, order-status, and state-level audit dashboard bui
 ### 1. Executive Overview
 High-level KPIs, monthly net revenue trend, fulfillment vs. status breakdown, order status share, and top revenue categories.
 
-![Executive Overview](images/page1_executive_overview.jpeg)
+![Executive Overview](images/page1_exceutive_overview.jpeg)
 
 ### 2. Orders & Category Deep Dive
 Order-level transaction log with status color-coding, size-wise units sold, B2B vs. non-B2B split, and courier status breakdown.
